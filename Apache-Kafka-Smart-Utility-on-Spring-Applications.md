@@ -576,7 +576,3 @@ Copy and paste this inside your `pom.xml` `dependencies` block.
   <version>1.0.0</version>
 </dependency>
 ```
-
-Reference Link
-
-[Kafkathen Package Registry](https://gitlab.trendyol.com/groups/seller/-/packages/?type=&orderBy=created_at&sort=desc&search%5B%5D=kafkathena&search%5B%5D=)
